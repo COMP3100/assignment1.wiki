@@ -55,21 +55,26 @@ Implementation needs:
  * Server side run with ‘-n’
 
 Matthew’s responsibilities: 
+
 **Structure of Client class:**
 * writeToServer
 * readFromServer
 * interaction structure with server (e.g. sending “HELO”, “AUTH” etc.)
+
 **Server class:**
 * Getters
 * Setters
 * Constructor
 
 Siobhan’s responsibilities:
+
 **Specifics in Client class:**
 * Implementation of allToLargest algorithm
 * Extracting job Id’s
 * Extracting server configurations
+
 **ReadXMLFile class**
+
 **Testing and fine tuning of code**
 
 Shared responsibilities:
