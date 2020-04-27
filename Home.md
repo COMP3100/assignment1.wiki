@@ -1,5 +1,7 @@
 Stage 1 Design Document 
+
 Allocation of cloud jobs for cost-effective resource utilisation in distributed systems
+
 Group members
 •	Matthew Long (45154929)
 •	Siobhan O’Malley (45167648)
